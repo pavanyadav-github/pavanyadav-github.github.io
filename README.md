@@ -2,7 +2,7 @@
 This repository contains the source code for my personal portfolio website, built to showcase my skills, projects, and achievements as a Computer Engineering student and backend developer.
 
 ## 🌐 Live Demo
-Visit: [https://yourusername.github.io](https://yourusername.github.io)
+Visit: [https://pavanyadav-github.github.io](https://pavanyadav-github.github.io)
 
 ---
 
