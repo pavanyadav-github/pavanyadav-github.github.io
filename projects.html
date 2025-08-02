@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects • Pavan R Yadav</title>
+  <meta name="description" content="Curated projects by Pavan R Yadav showcasing backend APIs, Spring Boot, and ML-integrated real-world implementations.">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans leading-relaxed">
+  <header class="max-w-4xl mx-auto p-6 flex justify-between items-center">
+    <div class="text-xl font-semibold">PavanYadav.dev</div>
+    <nav class="space-x-4 text-sm">
+      <a href="index.html" class="hover:underline">Home</a>
+      <a href="about.html" class="hover:underline">About</a>
+      <a href="resume.html" class="hover:underline">Resume</a>
+    </nav>
+  </header>
+
+  <main class="max-w-4xl mx-auto p-6 mt-8">
+    <h1 class="text-4xl font-bold mb-6">Projects</h1>
+
+    <!-- Full-featured E-Commerce Platform -->
+    <div class="bg-white shadow rounded-lg p-6 mb-8">
+      <h2 class="text-2xl font-semibold">Full-Featured E-Commerce Platform</h2>
+      <p class="mt-2 text-gray-700">
+        <strong>Problem:</strong> Need a secure, role-based e-commerce backend to manage products, orders, and users.<br/>
+        <strong>Solution:</strong> Built with Spring Boot, JWT authentication, and optimized data handling. Added role-based access control and order lifecycle management.<br/>
+        <strong>Tech:</strong> Java, Spring Boot, MongoDB, REST APIs, HTML/CSS/JS.<br/>
+        <strong>Outcome:</strong> Responsive API capable of supporting frontend integrations with clear separation of concerns.
+      </p>
+      <div class="mt-4 flex gap-4 text-sm">
+        <a href="https://github.com/pavanyadav-github" class="text-indigo-600 hover:underline" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Aquaponic Water Quality Prediction -->
+    <div class="bg-white shadow rounded-lg p-6 mb-8">
+      <h2 class="text-2xl font-semibold">Aquaponic Water Quality Prediction</h2>
+      <p class="mt-2 text-gray-700">
+        <strong>Problem:</strong> Maintaining water quality for aquaponic systems is complex due to multiple interacting variables.<br/>
+        <strong>Solution:</strong> Developed an ML decision support system using feature selection (RFECV + Genetic Algorithm), imbalance correction (M-SMOTE), and ensemble classifiers (XGBoost, CatBoost) to predict quality for fish, plants, and bacteria.<br/>
+        <strong>Tech:</strong> Python, M-SMOTE, Genetic Algorithms, XGBoost, CatBoost, Spring Boot integration for interface.<br/>
+        <strong>Outcome:</strong> Published research with validated performance; system aids in proactive quality control. 
+      </p>
+      <div class="mt-4 flex gap-4 text-sm">
+        <a href="https://journals.mriindia.com/index.php/ijacect/article/view/333" class="text-indigo-600 hover:underline" target="_blank" rel="noopener">Research Paper</a>
+      </div>
+    </div>
+
+    <!-- Contact call-to-action -->
+    <div class="mt-12 bg-white shadow rounded-lg p-6">
+      <h3 class="text-2xl font-semibold mb-2">Interested in collaborating?</h3>
+      <p class="mb-4">Drop me a message about your idea, internship, or project.</p>
+      <form action="https://formspree.io/f/xwpqnpwo" method="POST" data-formspree class="space-y-4">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+        <div>
+          <label for="name" class="block text-sm font-medium">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" class="mt-1 block w-full border rounded px-3 py-2" required/>
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" class="mt-1 block w-full border rounded px-3 py-2" required/>
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium">Message</label>
+          <textarea id="message" name="message" placeholder="Let's talk about your project..." class="mt-1 block w-full border rounded px-3 py-2" rows="4" required></textarea>
+        </div>
+        <div class="flex items-center gap-4">
+          <button type="submit" class="bg-indigo-600 text-white px-5 py-2 rounded">Send</button>
+          <div data-status class="text-sm text-gray-600"></div>
+        </div>
+      </form>
+      <div class="text-xs text-gray-500 mt-2">Form powered by Formspree.</div>
+    </div>
+  </main>
+
+  <footer class="text-center text-xs text-gray-500 py-6 border-t">
+    <div>© <span id="year"></span> Pavan R Yadav.</div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const forms = document.querySelectorAll("form[data-formspree]");
+      forms.forEach(form => {
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const statusEl = form.querySelector("[data-status]");
+          const data = new FormData(form);
+          const action = form.getAttribute("action");
+          statusEl.textContent = "Sending...";
+          try {
+            const resp = await fetch(action, {
+              method: "POST",
+              headers: { 'Accept': 'application/json' },
+              body: data
+            });
+            if (resp.ok) {
+              statusEl.textContent = "Message sent! Thank you.";
+              form.reset();
+            } else {
+              const result = await resp.json();
+              statusEl.textContent = result?.errors?.[0]?.message || "Oops, something went wrong.";
+            }
+          } catch (err) {
+            statusEl.textContent = "Network error. Try again later.";
+          }
+        });
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

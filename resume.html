@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume • Pavan R Yadav</title>
+  <meta name="description" content="Resume of Pavan R Yadav, backend developer.">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans leading-relaxed">
+  <header class="max-w-4xl mx-auto p-6 flex justify-between items-center">
+    <div class="text-xl font-semibold">PavanYadav.dev</div>
+    <nav class="space-x-4 text-sm">
+      <a href="index.html" class="hover:underline">Home</a>
+      <a href="about.html" class="hover:underline">About</a>
+      <a href="projects.html" class="hover:underline">Projects</a>
+      <a href="/resume.pdf" class="px-3 py-1 border rounded hover:bg-gray-100">Download PDF</a>
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto p-6 mt-8 bg-white shadow rounded-lg">
+    <h1 class="text-3xl font-bold mb-2">Pavan R Yadav</h1>
+    <p class="text-sm text-gray-600 mb-4">Backend Developer • Spring Boot • APIs • ML-aware Systems</p>
+
+    <section class="mb-6">
+      <h2 class="text-xl font-semibold border-b pb-1">Experience / Projects</h2>
+      <div class="mt-3">
+        <h3 class="font-semibold">Full-Featured E-Commerce Platform</h3>
+        <p class="text-sm">
+          Built a RESTful backend using Spring Boot with role-based JWT auth, optimized order handling, and separation of concerns to support frontend integration.
+        </p>
+      </div>
+      <div class="mt-3">
+        <h3 class="font-semibold">Aquaponic Water Quality Prediction</h3>
+        <p class="text-sm">
+          Developed a machine learning decision support system using RFECV + Genetic Algorithm for feature selection, M-SMOTE for class imbalance, and ensemble classifiers to predict water quality. Published in IJACECT. 
+        </p>
+      </div>
+    </section>
+
+    <section class="mb-6">
+      <h2 class="text-xl font-semibold border-b pb-1">Skills</h2>
+      <div class="mt-2 flex flex-wrap gap-3 text-sm">
+        <div class="px-2 py-1 bg-indigo-100 rounded">Java</div>
+        <div class="px-2 py-1 bg-indigo-100 rounded">Spring Boot</div>
+        <div class="px-2 py-1 bg-indigo-100 rounded">MySQL</div>
+        <div class="px-2 py-1 bg-indigo-100 rounded">REST APIs</div>
+        <div class="px-2 py-1 bg-indigo-100 rounded">Python</div>
+        <div class="px-2 py-1 bg-indigo-100 rounded">Machine Learning</div>
+        <div class="px-2 py-1 bg-indigo-100 rounded">Git</div>
+      </div>
+    </section>
+
+    <section class="mb-6">
+      <h2 class="text-xl font-semibold border-b pb-1">Education</h2>
+      <p class="text-sm mt-2">
+        Bachelor of Engineering (B.E.) in Computer Engineering, Mumbai University (2021–2025), CGPA: 7.35.<br/>
+        Higher Secondary Certificate (HSC), Maharashtra Board (2020–2021) – 73%.<br/>
+        Secondary School Certificate (SSC), Maharashtra Board (2018–2019) – 69%.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-xl font-semibold border-b pb-1">Contact</h2>
+      <p class="text-sm mt-2">
+        Email: <a href="mailto:pavanyadav8263@gmail.com" class="text-indigo-600">pavanyadav8263@gmail.com</a><br/>
+        GitHub: <a href="https://github.com/pavanyadav-github" class="text-indigo-600" target="_blank" rel="noopener">github.com/pavanyadav-github</a><br/>
+        LinkedIn: <a href="https://linkedin.com/in/yourprofile" class="text-indigo-600" target="_blank" rel="noopener">/in/yourprofile</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="text-center text-xs text-gray-500 py-6 border-t">
+    <div>© <span id="year"></span> Pavan R Yadav.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

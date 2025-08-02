@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About • Pavan R Yadav</title>
+  <meta name="description" content="About Pavan R Yadav, backend-first developer learning Spring Boot and building real-world APIs.">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans leading-relaxed">
+  <header class="max-w-4xl mx-auto p-6 flex justify-between items-center">
+    <div class="text-xl font-semibold">PavanYadav.dev</div>
+    <nav class="space-x-4 text-sm">
+      <a href="index.html" class="hover:underline">Home</a>
+      <a href="projects.html" class="hover:underline">Projects</a>
+      <a href="resume.html" class="hover:underline">Resume</a>
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto p-6 mt-8">
+    <h1 class="text-4xl font-bold mb-4">About Me</h1>
+    <div class="bg-white shadow rounded-lg p-6 space-y-6">
+      <p>
+        Computer Engineering student with hands-on experience in Java, Spring Boot, and REST APIs. Built full-stack projects and integrated ML models. Familiar with core technical tools and AWS Cloud Foundation services.
+      </p>
+      <div class="grid gap-6 md:grid-cols-2">
+        <div>
+          <h2 class="text-xl font-semibold mb-2">Core Skills</h2>
+          <ul class="list-disc list-inside space-y-1 text-sm">
+            <li>Java / Spring Boot</li>
+            <li>MySQL / SQL</li>
+            <li>HTML / CSS / JavaScript</li>
+            <li>RESTful APIs</li>
+            <li>AWS Cloud Foundations</li>
+            <li>Data Structures & Algorithms</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold mb-2">Tools & Communication</h2>
+          <p class="text-sm mt-1">
+            IntelliJ, VS Code, Postman, Git & GitHub; Languages: English & Hindi.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-semibold mb-2">Education</h2>
+        <p class="text-sm">
+          Bachelor of Engineering (B.E.) in Computer Engineering, Mumbai University (2021–2025), CGPA: 7.35.<br/>
+          Higher Secondary Certificate (HSC), Maharashtra Board (2020–2021) – 73%.<br/>
+          Secondary School Certificate (SSC), Maharashtra Board (2018–2019) – 69%.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-semibold mb-2">Achievements</h2>
+        <ul class="list-disc list-inside text-sm space-y-1">
+          <li>First-author research paper: “Design and Development of a Machine Learning-Based Decision Support System for Water Quality Prediction in Aquaponic Farming” published in IJACECT – May 2025.</li>
+          <li>AWS Academy Cloud Foundations Certified.</li>
+          <li>DLLE Volunteer (135+ hours) with university-approved report.</li>
+          <li>Recipient of DBT Scholarship (2021–25) awarded by DTE Maharashtra.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center text-xs text-gray-500 py-6 border-t">
+    <div>© <span id="year"></span> Pavan R Yadav.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
